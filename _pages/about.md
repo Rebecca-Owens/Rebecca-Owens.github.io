@@ -18,7 +18,7 @@ Using interdisciplinary methods, I examine how these systems are designed and ex
 ## <span class="marker">News</span>
 
 <ul class="news-list">
-  <li><strong>Dec 2026</strong> — Guest Lecture at the University of Southampton</em></li>
+  <li><strong>Dec 2026</strong> — Guest Lecture at the University of Southampton</li>
   <li><strong>Sept 2026</strong> — Hosted a Cyberinsurance Workshop </li>
   <li><strong>Aug 2026</strong> — New preprint: <a href="https://doi.org/10.48550/arXiv.2608.13369">Credible, Not Always Correct: How Reddit Users Verify AI-Generated Legal Advice</a></li>
   
